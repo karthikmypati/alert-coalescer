@@ -1,0 +1,25 @@
+{
+  "cooldown": 10,
+  "alerts": [
+    [
+      21,
+      "api",
+      "disk"
+    ],
+    [
+      5,
+      "api",
+      "disk"
+    ],
+    [
+      12,
+      "api",
+      "disk"
+    ],
+    [
+      35,
+      "api",
+      "disk"
+    ]
+  ]
+}
